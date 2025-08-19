@@ -1,0 +1,30 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "flutter-course-shopping-55ab9",
+          "appId": "1:368485904956:android:1bcf6f9a1aa3ea1d334939",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "flutter-course-shopping-55ab9",
+          "appId": "1:368485904956:ios:d829adadfe50d7b8334939",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "flutter-course-shopping-55ab9",
+          "configurations": {
+            "android": "1:368485904956:android:1bcf6f9a1aa3ea1d334939",
+            "ios": "1:368485904956:ios:d829adadfe50d7b8334939"
+          }
+        }
+      }
+    }
+  }
+}

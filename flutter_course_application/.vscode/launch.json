@@ -1,0 +1,72 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "NS Dev",
+      "type": "dart",
+      "request": "launch",
+      "flutterMode": "debug",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "NS Dev Android",
+      "type": "dart",
+      "request": "launch",
+      "flutterMode": "debug",
+      "deviceId": "emulator-5554",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "NS Dev iOS",
+      "type": "dart",
+      "request": "launch",
+      "flutterMode": "debug",
+      "deviceId": "9B050E28-1069DDE8E9C5",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "NS Dev Web",
+      "type": "dart",
+      "request": "launch",
+      "flutterMode": "debug",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "NS Dev (profile)",
+      "type": "dart",
+      "request": "launch",
+      "flutterMode": "profile",
+      "openDevTools": "network",
+      "flutterPlatform": "android-x86", // android-arm, android-arm64, android-x64
+      "deviceId": "",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "NS Dev Web",
+      "type": "dart",
+      "request": "launch",
+      "flutterMode": "debug",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "NS Prod ",
+      "type": "dart",
+      "request": "launch",
+      "flutterMode": "debug",
+      "program": "lib/prod.dart"
+    },
+    {
+      "name": "NS Prod (Release)",
+      "type": "dart",
+      "request": "launch",
+      "flutterMode": "release",
+      "program": "lib/prod.dart"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "NS iOS & Android",
+      "configurations": ["NS Dev Android", "NS Dev iOS"]
+    }
+  ]
+}
